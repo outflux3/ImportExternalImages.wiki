@@ -12,7 +12,7 @@ In the ProcessWire admin, images can only be in jpg, png or gif format, so there
 
 In terms of how this applies to use of this module, you will undoubtedly come across webp formatted images more and more, and those will now be rejected by the this module as long as webp is not specified as an allowed extension in the field. 
 
-There is a plan to eventually add a feature to the importer module that enables it to convert webp to jpg before importing. Until that is implemented, you have some options:
+There is a plan to eventually add a feature to the this module that enables it to convert webp to jpg before importing. Until that is implemented, you have some options:
 
 (1) Use Safari or some other browser that doesn't support webp instead to find the image (Safari doesn't currently support webp so you will get the jpg instead).
 
