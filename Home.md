@@ -12,7 +12,7 @@ Another commonly observed practice is for sites to now output images with a jpg/
 
 The module already checks to see if the exif filetype matches the image file extension. If it doesn't match, or if the image had no extension, it will add/correct the extension. The latest release of the module will also check to see if the image type is a webm and if so, it will remove the image, during the import process and show an error alert.
 
-### ## Further Info
+### Further Info
 
 Webp images are only an "output" format for the web and many browsers do not support webp. So there always needs to be a backup format for the browser to have a choice for which image to present. Browsers that support webp will use that and others will use the jpg version.
 
